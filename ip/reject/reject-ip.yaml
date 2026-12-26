@@ -1,0 +1,4 @@
+# 示例占位：拒绝 IP
+# behavior: ipcidr
+payload:
+  - '0.0.0.0/32'
