@@ -1,0 +1,8 @@
+# 示例：AI 服务域名
+# behavior: domain
+payload:
+  - '+.openai.com'
+  - '+.chatgpt.com'
+  - '+.anthropic.com'
+  - '+.claude.ai'
+  - '+.gemini.google.com'
