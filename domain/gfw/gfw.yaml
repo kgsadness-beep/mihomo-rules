@@ -1,0 +1,7 @@
+# 示例：常见需代理域名，非完整 GFW 列表
+# behavior: domain
+payload:
+  - '+.google.com'
+  - '+.youtube.com'
+  - '+.github.com'
+  - '+.wikipedia.org'
