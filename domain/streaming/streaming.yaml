@@ -1,0 +1,6 @@
+# 示例：流媒体域名
+# behavior: domain
+payload:
+  - '+.netflix.com'
+  - '+.youtube.com'
+  - '+.disneyplus.com'
