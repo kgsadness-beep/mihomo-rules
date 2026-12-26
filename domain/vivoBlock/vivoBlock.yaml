@@ -1,0 +1,4 @@
+# vivo/iQOO 拒绝：DOMAIN-SUFFIX,vcode-od.vivo.com.cn
+# behavior: domain
+payload:
+  - '+.vcode-od.vivo.com.cn'
