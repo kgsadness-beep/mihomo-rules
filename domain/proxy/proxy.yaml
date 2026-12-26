@@ -1,0 +1,6 @@
+# 示例：代理域名
+# behavior: domain
+payload:
+  - '+.google.com'
+  - '+.github.com'
+  - '+.openai.com'
