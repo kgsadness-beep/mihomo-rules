@@ -1,0 +1,6 @@
+# 示例：广告域名
+# behavior: domain
+payload:
+  - '+.doubleclick.net'
+  - '+.googlesyndication.com'
+  - '+.adservice.google.com'
