@@ -1,0 +1,5 @@
+# 示例：广告/追踪拒绝域名
+# behavior: domain
+payload:
+  - '+.doubleclick.net'
+  - '+.googlesyndication.com'
