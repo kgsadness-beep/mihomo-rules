@@ -1,0 +1,8 @@
+# 示例：社交域名
+# behavior: domain
+payload:
+  - '+.twitter.com'
+  - '+.x.com'
+  - '+.facebook.com'
+  - '+.instagram.com'
+  - '+.telegram.org'
