@@ -1,0 +1,5 @@
+# 示例：拒绝 classical
+# behavior: classical（不支持 MRS，见 README）
+payload:
+  - 'DOMAIN-SUFFIX,doubleclick.net'
+  - 'DOMAIN-KEYWORD,adservice'
