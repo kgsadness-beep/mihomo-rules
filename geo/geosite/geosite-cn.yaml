@@ -1,0 +1,4 @@
+# 需内核 geosite 数据
+# behavior: classical
+payload:
+  - 'GEOSITE,cn'
